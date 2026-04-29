@@ -1,65 +1,104 @@
-import Image from "next/image";
+import type { Metadata } from "next";
+import { Hero } from "@/components/Hero";
+import { StatsBar } from "@/components/StatsBar";
+import { ServicesGrid } from "@/components/ServicesGrid";
+import { PortfolioCard } from "@/components/PortfolioCard";
+import { CTASection } from "@/components/CTASection";
+import { buildPageMetadata } from "@/lib/seo";
+import {
+  CITY_CENTER_B17_LIVE_URL,
+  DEFAULT_META_TITLE,
+  HOME_META_DESCRIPTION,
+} from "@/lib/constants";
 
-export default function Home() {
+export const metadata: Metadata = buildPageMetadata({
+  title: DEFAULT_META_TITLE,
+  description: HOME_META_DESCRIPTION,
+  path: "/",
+});
+
+const homeServices = [
+  {
+    title: "Local SEO Optimization",
+    description:
+      "Dominate local search with maps visibility, citations, and on-page signals tuned for your city and service areas.",
+    href: "/services#local",
+  },
+  {
+    title: "Website Development",
+    description:
+      "Fast, SEO-ready sites that turn traffic into qualified leads — clean structure, schema, and conversion paths built-in.",
+    href: "/services#web",
+  },
+  {
+    title: "Google Business Profile Optimization",
+    description:
+      "Optimize your GBP for relevance, proximity, and prominence so you show up when buyers search nearby.",
+    href: "/services#local",
+  },
+];
+
+export default function HomePage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+    <>
+      <Hero />
+      <StatsBar />
+      <ServicesGrid
+        heading="Services preview"
+        sub="Three pillars we use to grow visibility and revenue — local, web, and Google Business."
+        services={homeServices}
+        variant="home"
+      />
+
+      <section className="bg-surface" aria-labelledby="portfolio-heading">
+        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+          <div className="mb-10 max-w-2xl">
+            <h2
+              id="portfolio-heading"
+              className="text-2xl font-bold tracking-tight text-primary sm:text-3xl"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+              Portfolio preview
+            </h2>
+            <p className="mt-3 text-muted sm:text-lg">
+              Proof-first delivery: rankings, technical SEO, and speed — with a
+              featured case study you can explore.
+            </p>
+          </div>
+          <div className="max-w-xl">
+            <PortfolioCard
+              featured
+              title="City Center B-17"
+              excerpt="Commercial destination in Islamabad: technical SEO, performance tuning, and local relevance to reach page one fast."
+              imageSrc="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+              imageAlt="Modern city buildings representing commercial property development"
+              tags={["SEO", "Website", "Performance", "Ranking"]}
+              metrics={[
+                { label: "SEO score", value: "100/100" },
+                { label: "Indexed", value: "In 7 days" },
+                { label: "Performance", value: "99/100" },
+                { label: "Ranking goal", value: "Google Page 1" },
+              ]}
+              href="/portfolio"
+              demoUrl={CITY_CENTER_B17_LIVE_URL}
+            />
+          </div>
+        </div>
+      </section>
+
+      <CTASection
+        title="Ready to Grow Your Business Online?"
+        description="Start with a free SEO audit — we’ll pinpoint quick wins and a 90-day growth plan."
+        primaryLabel="WhatsApp Now"
+      />
+
+      <section className="border-t border-primary/10 bg-background py-12">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <p className="text-center text-sm font-medium text-muted">
+            Trusted approach: transparent reporting, measurable rankings, and
+            speed as a default — not an upsell.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </section>
+    </>
   );
 }
