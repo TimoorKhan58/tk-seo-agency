@@ -3,6 +3,11 @@ export const SITE_TAGLINE = "Rank Higher. Grow Faster.";
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://timoordigital.com";
 
+/** Google Search Console — HTML tag verification (`metadata.verification.google` in root layout). */
+export const GOOGLE_SITE_VERIFICATION =
+  process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ??
+  "8CxGDLedqP_1w_OlYGv5FHi8tqSxHxr6DBuZfY3wzw4";
+
 /** Update with your business WhatsApp (digits only, country code, no +) */
 export const WHATSAPP_PHONE = "923309089380";
 

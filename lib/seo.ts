@@ -3,6 +3,7 @@ import {
   CONTACT_EMAIL,
   DEFAULT_META_DESCRIPTION,
   DEFAULT_META_TITLE,
+  GOOGLE_SITE_VERIFICATION,
   SITE_NAME,
   SITE_URL,
   SOCIAL,
@@ -128,6 +129,9 @@ export function rootMetadata(): Metadata {
         "max-snippet": -1,
         "max-video-preview": -1,
       },
+    },
+    verification: {
+      google: GOOGLE_SITE_VERIFICATION,
     },
   };
 }
