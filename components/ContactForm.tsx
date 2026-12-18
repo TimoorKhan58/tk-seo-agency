@@ -98,7 +98,7 @@ export function ContactForm({ requestedService }: { requestedService?: string })
         <h3 ref={draftHeading} tabIndex={-1}>Choose how to send your enquiry</h3>
         <p>Review your draft in WhatsApp or your email app, then send it when you’re ready.</p>
         <div className="actions">
-          <a className="button button-small" href={draft.whatsapp} target="_blank" rel="noopener noreferrer">Open WhatsApp <span aria-hidden="true">↗</span></a>
+          <a className="button button-small" href={draft.whatsapp} target="_blank" rel="noopener noreferrer">Open WhatsApp <span aria-hidden="true">→</span></a>
           <a className="button button-outline button-small" href={draft.email}>Open email draft</a>
         </div>
       </div>}

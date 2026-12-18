@@ -37,7 +37,7 @@ export function Navbar() {
           <span className="brand-mark" aria-hidden="true" />{SITE_NAME}
         </Link>
         <nav className="desktop-nav" aria-label="Primary">{navLinks()}</nav>
-        <Link className="button button-small desktop-audit" href={auditPath}>Get a free audit <span aria-hidden="true">↗</span></Link>
+        <Link className="button button-small desktop-audit" href={auditPath}>Get a free audit <span aria-hidden="true">→</span></Link>
         <details className="mobile-menu" ref={disclosure}
           onKeyDown={(event) => {
             if (event.key === "Escape") {
@@ -48,7 +48,7 @@ export function Navbar() {
           <summary>Menu</summary>
           <nav aria-label="Mobile navigation">
             {navLinks()}
-            <Link className="button button-small" href={auditPath} onClick={closeMenu}>Get a free audit <span aria-hidden="true">↗</span></Link>
+            <Link className="button button-small" href={auditPath} onClick={closeMenu}>Get a free audit <span aria-hidden="true">→</span></Link>
           </nav>
         </details>
       </div>

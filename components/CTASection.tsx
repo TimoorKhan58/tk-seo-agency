@@ -9,7 +9,7 @@ export function CTASection() {
           <h2>What should you fix first?</h2>
           <p>Share a public URL and tell us what you want the page to do. We’ll review it and point you to up to three priorities.</p>
         </div>
-        <Link className="button button-invert" href={auditPath}>Get a free SEO audit <span aria-hidden="true">↗</span></Link>
+        <Link className="button button-invert" href={auditPath}>Get a free SEO audit <span aria-hidden="true">→</span></Link>
       </div>
     </section>
   );

@@ -18,7 +18,7 @@ export function Footer() {
         </nav>
         <div className="footer-links">
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-          <a href={WHATSAPP_CHAT_URL} target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+          <a href={WHATSAPP_CHAT_URL} target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">→</span></a>
           <Link href="/privacy">Privacy</Link>
         </div>
       </div>

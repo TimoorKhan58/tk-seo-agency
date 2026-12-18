@@ -34,7 +34,7 @@ export default async function ServicePage({ params }: Props) {
         <Link className="text-link back-link" href="/services"><span aria-hidden="true">←</span> All services</Link>
         <h1>{service.searchTitle}.</h1>
         <p className="lede">{service.description}</p>
-        <Link className="button" href={`/contact?service=${slug}#enquiry`}>Discuss {service.title.toLowerCase()} <span aria-hidden="true">↗</span></Link>
+        <Link className="button" href={`/contact?service=${slug}#enquiry`}>Discuss {service.title.toLowerCase()} <span aria-hidden="true">→</span></Link>
       </section>
       <section className="section cool-section"><div className="shell">
         <div className="section-heading">
@@ -46,7 +46,7 @@ export default async function ServicePage({ params }: Props) {
       </div></section>
       <section className="shell section prose">
         <h2>{service.question}</h2><p>{service.answer}</p>
-        <Link className="text-link" href="/portfolio/city-center-b17">See what we built for City Center B-17 <span aria-hidden="true">↗</span></Link>
+        <Link className="text-link" href="/portfolio/city-center-b17">See what we built for City Center B-17 <span aria-hidden="true">→</span></Link>
       </section>
     </>
   );

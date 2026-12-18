@@ -9,7 +9,7 @@ export function Hero() {
         <h1>SEO & websites for <em>service businesses.</em></h1>
         <p className="lede">Help more of the right customers find you on Google and give them a clear way to enquire when they land on your site.</p>
         <div className="actions">
-          <Link className="button" href={auditPath}>Get a free SEO audit <span aria-hidden="true">↗</span></Link>
+          <Link className="button" href={auditPath}>Get a free SEO audit <span aria-hidden="true">→</span></Link>
           <Link className="button button-outline" href="/portfolio">See our work <span aria-hidden="true">→</span></Link>
         </div>
         <p className="hero-note">Start with one page and up to three priorities.</p>

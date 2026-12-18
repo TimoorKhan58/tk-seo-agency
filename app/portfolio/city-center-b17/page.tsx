@@ -22,7 +22,7 @@ export default function CityCenterCaseStudy() {
         <Link href="/portfolio" className="text-link back-link"><span aria-hidden="true">←</span> Selected work</Link>
         <h1>City Center B-17.</h1>
         <p className="lede">A website for prospective tenants comparing shops, flats and offices in C1 Markaz, Islamabad.</p>
-        <a className="button" href={CITY_CENTER_B17_LIVE_URL} target="_blank" rel="noopener noreferrer">Visit the live website <span aria-hidden="true">↗</span></a>
+        <a className="button" href={CITY_CENTER_B17_LIVE_URL} target="_blank" rel="noopener noreferrer">Visit the live website <span aria-hidden="true">→</span></a>
       </section>
       <div className="shell case-full">
         <Image src="/city-center.webp" width={1440} height={990}
@@ -40,7 +40,7 @@ export default function CityCenterCaseStudy() {
         </ul>
         <h2>What you can verify</h2>
         <p>On the live site, open the spaces section, choose a rental type and follow a viewing link. The site identifies which property the visitor is asking about so they can review the message before sending it.</p>
-        <Link className="text-link" href="/services/website-development">Explore website development <span aria-hidden="true">↗</span></Link>
+        <Link className="text-link" href="/services/website-development">Explore website development <span aria-hidden="true">→</span></Link>
       </section>
       <CTASection />
     </>

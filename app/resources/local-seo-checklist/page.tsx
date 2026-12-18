@@ -31,7 +31,7 @@ export default function LocalSeoChecklist() {
           {checks.map(([title, description]) => <section key={title}><h2>{title}</h2><p>{description}</p></section>)}
         </div>
         <p>For details on Google’s tooling, see the <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">SEO Starter Guide</a> and <a href="https://support.google.com/business/answer/3038177">Business Profile eligibility guidelines</a>.</p>
-        <Link className="text-link" href="/services/local-seo">Explore local SEO support <span aria-hidden="true">↗</span></Link>
+        <Link className="text-link" href="/services/local-seo">Explore local SEO support <span aria-hidden="true">→</span></Link>
       </article>
       <CTASection />
     </>

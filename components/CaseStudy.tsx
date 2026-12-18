@@ -14,7 +14,7 @@ export function CaseStudy() {
         <p className="eyebrow">Property leasing · Islamabad</p>
         <h3>City Center B-17</h3>
         <p>A leasing website that helps visitors compare shops, flats and offices, understand typical rents and request photos or a viewing on WhatsApp.</p>
-        <Link className="text-link" href={CASE_STUDY_PATH}>View the City Center case study <span aria-hidden="true">↗</span></Link>
+        <Link className="text-link" href={CASE_STUDY_PATH}>View the City Center case study <span aria-hidden="true">→</span></Link>
       </div>
     </article>
   );

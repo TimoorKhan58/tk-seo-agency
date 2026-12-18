@@ -26,10 +26,10 @@ export default async function ContactPage({ searchParams }: Props) {
         <div className="contact-details">
           <h2 id="enquiry-title">Tell us what you need</h2>
           <p>Use the form to prepare a message, or contact us directly to discuss a larger project.</p>
-          <a className="text-link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL} <span aria-hidden="true">↗</span></a>
-          <a className="text-link" href={WHATSAPP_CHAT_URL} target="_blank" rel="noopener noreferrer">Message on WhatsApp <span aria-hidden="true">↗</span></a>
+          <a className="text-link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL} <span aria-hidden="true">→</span></a>
+          <a className="text-link" href={WHATSAPP_CHAT_URL} target="_blank" rel="noopener noreferrer">Message on WhatsApp <span aria-hidden="true">→</span></a>
           <p>{LOCATION}</p>
-          <Link href="/privacy" className="text-link">How we handle enquiries <span aria-hidden="true">↗</span></Link>
+          <Link href="/privacy" className="text-link">How we handle enquiries <span aria-hidden="true">→</span></Link>
         </div>
         <div>
           <ContactForm key={requestedService} requestedService={requestedService} />
