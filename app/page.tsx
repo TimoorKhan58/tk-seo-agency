@@ -45,7 +45,7 @@ export default function Home() {
           </ol>
           <div className="resource-callout">
             <h3>Checking your own site?</h3>
-            <Link className="text-link" href="/resources/local-seo-checklist">Read the local SEO checklist <span aria-hidden="true">→</span></Link>
+            <Link prefetch={false} className="text-link" href="/resources/local-seo-checklist">Read the local SEO checklist <span aria-hidden="true">→</span></Link>
           </div>
         </div>
       </section>
