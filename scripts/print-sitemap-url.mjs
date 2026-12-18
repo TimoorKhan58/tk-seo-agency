@@ -1,9 +1,4 @@
-/**
- * Prints the sitemap URL to submit in Google Search Console (after setting
- * NEXT_PUBLIC_SITE_URL in production).
- */
-const base = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://timoordigital.com"
-).replace(/\/$/, "");
-
-console.log(`Sitemap URL (submit in Google Search Console → Sitemaps):\n${base}/sitemap.xml`);
+const origin = new URL(
+  process.env.SITE_CANONICAL_ORIGIN || "https://tk-seo-agency.vercel.app",
+).origin;
+console.log(new URL("/sitemap.xml", origin).href);

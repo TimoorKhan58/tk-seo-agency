@@ -13,14 +13,14 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "linear-gradient(135deg, #0A1628 0%, #0f2440 100%)",
+          background: "#243bde",
           fontSize: 18,
           fontWeight: 800,
-          color: "#C9A84C",
+          color: "#ffffff",
           fontFamily: "system-ui, sans-serif",
         }}
       >
-        TD
+        tk.
       </div>
     ),
     { ...size },

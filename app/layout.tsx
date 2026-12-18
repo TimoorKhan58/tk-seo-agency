@@ -1,63 +1,30 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Sans } from "next/font/google";
+import localFont from "next/font/local";
+import { Analytics } from "@vercel/analytics/next";
 import "@/styles/globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { WhatsAppButton } from "@/components/WhatsAppButton";
-import {
-  localBusinessJsonLd,
-  organizationJsonLd,
-  rootMetadata,
-  websiteJsonLd,
-} from "@/lib/seo";
+import { rootMetadata } from "@/lib/seo";
 
-const dmSans = DM_Sans({
-  subsets: ["latin"],
+const dmSans = localFont({
+  src: "./fonts/dm-sans-latin.woff2",
   variable: "--font-dm-sans",
+  weight: "400 800",
   display: "swap",
 });
 
 export const metadata: Metadata = rootMetadata();
+export const viewport: Viewport = { themeColor: "#f7f5ef", colorScheme: "light" };
 
-export const viewport: Viewport = {
-  width: "device-width",
-  initialScale: 1,
-  themeColor: "#0A1628",
-  colorScheme: "dark light",
-};
-
-const jsonLd = [
-  organizationJsonLd(),
-  localBusinessJsonLd(),
-  websiteJsonLd(),
-];
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${dmSans.variable} h-full`}>
-      <body className="min-h-full flex flex-col bg-background text-foreground antialiased">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(jsonLd),
-          }}
-        />
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-primary"
-        >
-          Skip to content
-        </a>
+    <html lang="en" className={dmSans.variable}>
+      <body>
+        <a className="skip-link" href="#main-content">Skip to content</a>
         <Navbar />
-        <main id="main-content" className="flex-1">
-          {children}
-        </main>
+        <main id="main-content" tabIndex={-1}>{children}</main>
         <Footer />
-        <WhatsAppButton />
+        {process.env.VERCEL_ENV === "production" && <Analytics />}
       </body>
     </html>
   );

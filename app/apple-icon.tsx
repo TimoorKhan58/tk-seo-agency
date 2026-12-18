@@ -16,7 +16,7 @@ export default function AppleIcon() {
           alignItems: "center",
           justifyContent: "center",
           padding: 20,
-          background: "linear-gradient(135deg, #0A1628 0%, #0f2440 100%)",
+          background: "#243bde",
           fontFamily: "system-ui, sans-serif",
         }}
       >
@@ -24,11 +24,11 @@ export default function AppleIcon() {
           style={{
             fontSize: 42,
             fontWeight: 800,
-            color: "#C9A84C",
+            color: "#ffffff",
             lineHeight: 1,
           }}
         >
-          TD
+          tk.
         </div>
         <div
           style={{
