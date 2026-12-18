@@ -23,7 +23,7 @@ export function Navbar() {
 
   function navLinks() {
     return links.map(({ href, label }) => (
-      <Link key={href} href={href} onClick={closeMenu}
+      <Link prefetch={false} key={href} href={href} onClick={closeMenu}
         aria-current={pathname === href ? "page" : pathname.startsWith(`${href}/`) ? "location" : undefined}>
         {label}
       </Link>
@@ -33,11 +33,11 @@ export function Navbar() {
   return (
     <header className="site-header">
       <div className="shell nav-row">
-        <Link href="/" className="brand" aria-label={`${SITE_NAME} home`} onClick={closeMenu}>
+        <Link prefetch={false} href="/" className="brand" aria-label={`${SITE_NAME} home`} onClick={closeMenu}>
           <span className="brand-mark" aria-hidden="true" />{SITE_NAME}
         </Link>
         <nav className="desktop-nav" aria-label="Primary">{navLinks()}</nav>
-        <Link className="button button-small desktop-audit" href={auditPath}>Get a free audit <span aria-hidden="true">→</span></Link>
+        <Link prefetch={false} className="button button-small desktop-audit" href={auditPath}>Get a free audit <span aria-hidden="true">→</span></Link>
         <details className="mobile-menu" ref={disclosure}
           onKeyDown={(event) => {
             if (event.key === "Escape") {
@@ -48,7 +48,7 @@ export function Navbar() {
           <summary>Menu</summary>
           <nav aria-label="Mobile navigation">
             {navLinks()}
-            <Link className="button button-small" href={auditPath} onClick={closeMenu}>Get a free audit <span aria-hidden="true">→</span></Link>
+            <Link prefetch={false} className="button button-small" href={auditPath} onClick={closeMenu}>Get a free audit <span aria-hidden="true">→</span></Link>
           </nav>
         </details>
       </div>
